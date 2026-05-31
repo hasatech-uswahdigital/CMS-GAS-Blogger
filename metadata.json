@@ -1,0 +1,6 @@
+{
+  "name": "Hasa Store Blogger CMS Generator",
+  "description": "Platform modern untuk meluncurkan database, sistem keamanan, dan generator Google Apps Script (GAS) untuk Blogger E-Commerce Hasa Store.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
